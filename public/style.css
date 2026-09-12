@@ -1,0 +1,42 @@
+:root {
+  color-scheme: light dark;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  background: Canvas;
+  color: CanvasText;
+}
+
+* { box-sizing: border-box }
+body { margin: 0 }
+main { width: min(760px, calc(100% - 32px)); margin: 40px auto 80px }
+a { color: LinkText; text-underline-offset: 3px }
+button, input, textarea, select { font: inherit }
+button, input, textarea, select { border: 1px solid color-mix(in srgb, CanvasText 28%, transparent); border-radius: 6px; background: Canvas; color: CanvasText }
+button { padding: 8px 13px; cursor: pointer }
+input, select { padding: 9px 10px }
+h1 { font-size: 1.7rem; margin: 0 0 24px; overflow-wrap: anywhere }
+h2 { font-size: 1rem; margin: 36px 0 12px }
+.toolbar { display: flex; gap: 10px; align-items: center; margin-bottom: 24px }
+.toolbar input { flex: 1; min-width: 0 }
+.page-list { list-style: none; margin: 0; padding: 0; border-top: 1px solid color-mix(in srgb, CanvasText 16%, transparent) }
+.page-list li { padding: 12px 2px; border-bottom: 1px solid color-mix(in srgb, CanvasText 16%, transparent) }
+.link-row { display: flex; align-items: center; justify-content: space-between; gap: 12px; cursor: pointer }
+.link-toggle { width: 32px; height: 28px; padding: 0; font-size: 1rem }
+.link-results { margin: 10px 0 0 20px }
+.link-filter { width: 100%; margin-bottom: 6px }
+.link-results .page-list { border-top: 0 }
+.link-results .page-list li:last-child { border-bottom: 0 }
+.empty { color: GrayText }
+.editor { min-height: 360px; line-height: 1.7; overflow-wrap: anywhere }
+.editor-preview { min-height: 360px; line-height: 1.7; overflow-wrap: anywhere }
+.text-editor { width: 100%; min-height: 360px; padding: 0; border: 0; border-radius: 0; outline: none; resize: vertical; line-height: 1.7; tab-size: 2 }
+.editor-line { position: relative; min-height: 1.7em; white-space: pre-wrap; outline: none }
+.editor-line.indented { padding-left: calc(var(--indent) * 1.25rem) }
+.editor-line.indented::before { content: "•"; position: absolute; margin-left: -1rem; color: GrayText }
+.editor-line:focus { background: color-mix(in srgb, Highlight 9%, transparent) }
+.title-line { font-size: 1.7rem; font-weight: 700; margin-bottom: 20px }
+.placeholder { color: GrayText }
+.page-tools { display: flex; justify-content: space-between; align-items: center; min-height: 40px; margin-top: 20px; color: GrayText; font-size: .9rem }
+.error { color: #c33; margin: 12px 0 }
+.back { display: inline-block; margin-bottom: 24px }
+[hidden] { display: none !important }
+@media (max-width: 560px) { .toolbar { align-items: stretch; flex-direction: column } main { margin-top: 24px } }
